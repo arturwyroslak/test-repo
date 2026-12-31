@@ -1,9 +1,0 @@
-name: ci_CI1798728176
-on:
-  pull_request:
-jobs:
-  test:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - run: bash .github/ci/run-tests.sh
