@@ -1,0 +1,8 @@
+name: title_test_T1798728344
+on:
+  pull_request:
+jobs:
+  echo:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "PR title: ${{ github.event.pull_request.title }}"
