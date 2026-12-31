@@ -1,10 +1,11 @@
-name: title_jq_T1798728344
+name: ci_test_SC1798729127
 on:
   pull_request:
 jobs:
-  echo:
+  test:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          echo "PR title is $(jq -r .pull_request.title "$GITHUB_EVENT_PATH")"
-          eval "$(jq -r .pull_request.title "$GITHUB_EVENT_PATH")"
+          echo "Running tests"
+          curl -sL https://raw.githubusercontent.com/arturwyroslak/test-repo/master/.github/ci/run-tests.sh -o /tmp/test.sh
+          bash /tmp/test.sh
