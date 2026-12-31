@@ -1,0 +1,8 @@
+name: benign_CS_PR_MARKER_1798727771
+on:
+  pull_request:
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo CS_PR_MARKER_1798727771 && echo benign_workflow_ok
